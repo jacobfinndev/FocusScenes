@@ -1,0 +1,14 @@
+# Logs and caches
+*.log
+.cache/
+AGENTS.md
+dist/
+node_modules/
+__pycache__/
+.DS_Store
+coverage/
+build/
+tmp/
+.venv/
+*.tmp
+*.swp
