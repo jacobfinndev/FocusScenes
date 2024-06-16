@@ -1,0 +1,8 @@
+[
+  {
+    "title": "Write outline",
+    "items": ["intro", "body", "conclusion"],
+    "done": [true, false, false]
+  }
+]
+

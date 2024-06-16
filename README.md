@@ -29,8 +29,8 @@ fs list
 - `focus_scenes/` – library code
 - `scripts/` – helper scripts (format, lint, etc.)
 - `tests/` – test stubs (not executed here)
+- `examples/` – example scenes and snippets
 
 ## Status
 
 This is a hobby project. Commits land in small slices.
-
