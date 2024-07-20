@@ -29,3 +29,10 @@ class Storage:
         ]
         self.path.write_text(json.dumps(data, indent=2))
 
+    def remove(self, index: int) -> bool:
+        scenes = self.load()
+        if index < 0 or index >= len(scenes):
+            return False
+        scenes.pop(index)
+        self.save(scenes)
+        return True

@@ -68,6 +68,10 @@ def build_parser() -> argparse.ArgumentParser:
     pt.add_argument("index", type=int)
     pt.set_defaults(func=_cmd_toggle)
 
+    pd = sub.add_parser("drop", help="remove a scene by index")
+    pd.add_argument("index", type=int)
+    pd.set_defaults(func=lambda a: print("removed" if Storage().remove(a.index) else "invalid index"))
+
     ps = sub.add_parser("start", help="start a short timer")
     ps.add_argument("--minutes", type=int, default=25)
     ps.set_defaults(func=_cmd_start)
@@ -80,4 +84,3 @@ def main(argv=None) -> int:
     args = p.parse_args(argv)
     args.func(args)
     return 0
-
