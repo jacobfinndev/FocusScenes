@@ -8,6 +8,7 @@ __pycache__/
 .DS_Store
 coverage/
 build/
+.vscode/
 tmp/
 .venv/
 *.tmp

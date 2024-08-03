@@ -34,3 +34,12 @@ fs list
 ## Status
 
 This is a hobby project. Commits land in small slices.
+
+## Install (editable)
+
+No packaging yet. For quick use, add `cli/` to your `PATH`:
+
+```
+chmod +x cli/fs
+export PATH="$PWD/cli:$PATH"
+```
