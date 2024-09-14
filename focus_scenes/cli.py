@@ -57,15 +57,15 @@ def build_parser() -> argparse.ArgumentParser:
 
     pn = sub.add_parser("new", help="add a new scene")
     pn.add_argument("--title", required=True)
-    pn.add_argument("--item", action="append")
+    pn.add_argument("--item", action="append", help="add checklist item (repeat)")
     pn.set_defaults(func=_cmd_new)
 
     pl = sub.add_parser("list", help="list scenes")
     pl.set_defaults(func=_cmd_list)
 
     pt = sub.add_parser("toggle", help="toggle item done")
-    pt.add_argument("scene", type=int)
-    pt.add_argument("index", type=int)
+    pt.add_argument("scene", type=int, help="scene index from list")
+    pt.add_argument("index", type=int, help="item index in scene")
     pt.set_defaults(func=_cmd_toggle)
 
     pd = sub.add_parser("drop", help="remove a scene by index")
@@ -73,7 +73,7 @@ def build_parser() -> argparse.ArgumentParser:
     pd.set_defaults(func=lambda a: print("removed" if Storage().remove(a.index) else "invalid index"))
 
     ps = sub.add_parser("start", help="start a short timer")
-    ps.add_argument("--minutes", type=int, default=25)
+    ps.add_argument("--minutes", type=int, default=25, help="length of timer")
     ps.set_defaults(func=_cmd_start)
 
     return p
