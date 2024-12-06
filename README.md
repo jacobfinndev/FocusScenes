@@ -21,6 +21,8 @@ I often hesitate when starting a task. FocusScenes nudges me to define a small s
 fs new --title "Write outline" --item "intro" --item "body"
 fs start --minutes 25
 fs list
+fs toggle 0 1
+fs drop 0
 ```
 
 ## Project Layout
